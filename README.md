@@ -1,0 +1,2 @@
+# minecraftsmp
+servidor legau
